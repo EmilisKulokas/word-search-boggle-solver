@@ -1,0 +1,9 @@
+4
+a a a a
+a a a a
+a a a a
+a a a a
+algorithm
+computer
+java
+testing
